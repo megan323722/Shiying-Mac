@@ -4,6 +4,14 @@
 
 把获准下载的参考视频保存到自己选的文件夹。拾影是用 SwiftUI 写的 Mac 小工具，支持从一段分享文案中提取第一个链接、预览作品信息、选择可用格式、修改文件名和查看最近下载。
 
+## 下载安装
+
+**[下载拾影 1.2 通用安装包（DMG，2.8 MB）](https://github.com/megan323722/Shiying-Mac/releases/download/v1.2/Shiying-1.2-universal.dmg)** · [版本说明与 SHA-256 校验值](https://github.com/megan323722/Shiying-Mac/releases/tag/v1.2)
+
+适用于 macOS 14 及以上的 Apple 芯片和 Intel Mac。双击打开 DMG，将「拾影」拖入「应用程序」文件夹，推出安装盘，再从「应用程序」启动。安装时无需 Xcode 或 Python。
+
+此版本仅做了本地签名，未经 Apple 公证，首次启动可能被 macOS 拦截。请核对文件来源及校验值，并参阅 [Apple 安全打开 App 的说明](https://support.apple.com/zh-cn/102445)。
+
 ## 支持范围
 
 | 来源 | 默认行为 |
@@ -15,7 +23,7 @@
 
 仅保存自己的视频，或已获得授权且平台允许下载的内容。拾影保留原文件中的画面水印。公开可见不代表允许下载。暂不支持图集、直播、需要登录或受保护的资源。平台页面变化可能影响解析结果。
 
-## 构建和运行
+## 从源码构建（可选）
 
 需要 Apple 芯片 Mac、macOS 14 或以上、支持 macOS 14 的 Xcode 命令行工具和 Python 3。Python 只在构建时用于打包图标。在项目目录的终端执行以下命令。
 

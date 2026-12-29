@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>拾影</string>
+<key>CFBundleDisplayName</key><string>拾影</string>
+<key>CFBundleIdentifier</key><string>local.shiying.community</string>
+<key>CFBundleExecutable</key><string>Shiying</string>
+<key>CFBundleVersion</key><string>3</string>
+<key>CFBundleShortVersionString</key><string>1.2</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>Shiying.icns</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+<key>NSDownloadsFolderUsageDescription</key><string>将你选中的视频保存到下载文件夹。</string>
+</dict></plist>

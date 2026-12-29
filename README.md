@@ -8,9 +8,34 @@
 
 **[下载拾影 1.2 通用安装包（DMG，2.8 MB）](https://github.com/megan323722/Shiying-Mac/releases/download/v1.2/Shiying-1.2-universal.dmg)** · [版本说明与 SHA-256 校验值](https://github.com/megan323722/Shiying-Mac/releases/tag/v1.2)
 
-适用于 macOS 14 及以上的 Apple 芯片和 Intel Mac。双击打开 DMG，将「拾影」拖入「应用程序」文件夹，推出安装盘，再从「应用程序」启动。安装时无需 Xcode 或 Python。
+适用于 macOS 14 及以上的 Apple 芯片和 Intel Mac。安装时无需 Xcode 或 Python。
 
-此版本仅做了本地签名，未经 Apple 公证，首次启动可能被 macOS 拦截。请核对文件来源及校验值，并参阅 [Apple 安全打开 App 的说明](https://support.apple.com/zh-cn/102445)。
+1. 从本项目的 GitHub 发布页下载 `Shiying-1.2-universal.dmg`。双击打开，把「拾影」拖到右侧的「应用程序」文件夹。
+2. 推出安装盘。在访达中打开「应用程序」，双击「拾影」。如果已经打开，就可以直接使用。
+
+### 首次打开被拦截怎么办
+
+拾影 1.2 仅做了本地签名，未经 Apple 公证。如果提示「无法验证开发者」或「Apple 无法检查此 App 是否包含恶意软件」，请先确认来源可信、安装包未被篡改，再按以下步骤操作。
+
+1. 点「完成」或「取消」关闭提示，保留「拾影」。
+2. 点屏幕左上角的苹果菜单，打开 **系统设置 → 隐私与安全性**，向下滚动到 **安全性**。
+3. 找到提到「拾影」的拦截提示，点 **仍要打开**。如果系统要求验证身份，按提示使用触控 ID 或 Mac 登录密码。
+4. 再次确认应用名称是「拾影」，点 **打开**。以后通常可以直接双击启动。
+
+**没看到「仍要打开」？** 按钮在尝试打开后约一小时内可用。请回到「应用程序」再双击一次「拾影」，然后重新查看设置。公司或学校管理的 Mac 可能需要联系管理员。
+
+**以下情况请停止安装**
+
+如果提示应用「已损坏」「将损坏你的电脑」、检测到恶意软件或校验值不一致，请勿继续打开。无需关闭 Mac 的系统安全保护。
+
+<details>
+<summary>如何核对安装包的 SHA-256 校验值</summary>
+
+打开「终端」，输入 `shasum -a 256`，再敲一个空格。把下载的 DMG 文件拖入终端窗口并按回车。将输出的第一串字符与[该版本发布页](https://github.com/megan323722/Shiying-Mac/releases/tag/v1.2)列出的 SHA-256 逐位比对。一致表示文件与发布版本相同，不能单独证明软件安全。
+
+</details>
+
+[Apple 官方图文说明](https://support.apple.com/zh-cn/102445) · [Apple 关于按钮显示时间的说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)
 
 ## 支持范围
 
